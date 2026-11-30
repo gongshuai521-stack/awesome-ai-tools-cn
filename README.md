@@ -35,6 +35,7 @@
 
 ## 图像生成
 
+- [Doodle to Art](https://doodletoart.site/zh) - 每个登录账号可免费将一幅手绘草图生成插画并下载无额外水印的原图，后续使用预付积分。
 - [即梦](https://jimeng.jianying.com) - 字节跳动旗下 AI 图像创作平台
 - [通义万相](https://tongyi.aliyun.com/wanxiang) - 阿里旗下 AI 图像生成
 
