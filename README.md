@@ -28,6 +28,7 @@
 - [通义千问](https://tongyi.aliyun.com) - 阿里出品，办公场景整合度高
 - [文心一言](https://yiyan.baidu.com) - 百度出品，中文知识问答
 - [智谱清言](https://chatglm.cn) - 智谱 AI 出品，长文本与代码能力均衡
+- [Sofia](https://www.sofia-post.com/en) - 根据产品照片撰写社交媒体文案，WhatsApp 工作流需能使用该服务
 
 ## 长文档处理
 
