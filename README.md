@@ -42,6 +42,7 @@
 
 - [可灵 AI](https://klingai.com) - 快手旗下 AI 视频生成
 - [即梦视频](https://jimeng.jianying.com) - 图生视频、文生视频
+- [LobbyClip](https://www.lobbyclip.com/) - 将朋友、情侣或宠物的两张照片制作成 Hotel Lobby 风格双人短片
 
 ## 办公与 PPT
 
