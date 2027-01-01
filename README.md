@@ -57,6 +57,7 @@
 
 - [秘塔 AI 搜索](https://metaso.cn) - 没有广告、结果带出处
 - [夸克](https://www.quark.cn) - 阿里旗下智能搜索
+- [Altworthy MCP](https://altworthy.com/agents) - 在 AI 助手中查找大型科技公司旗下应用的替代品，比较所属公司、价格和许可证，查看来源和核实日期
 
 ## 编程辅助
 
