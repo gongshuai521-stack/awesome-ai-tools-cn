@@ -42,6 +42,7 @@
 
 - [可灵 AI](https://klingai.com) - 快手旗下 AI 视频生成
 - [即梦视频](https://jimeng.jianying.com) - 图生视频、文生视频
+- [GenPlenty](https://genplenty.com/) - 用文字描述主体动作和镜头运动，将静态图片转为短视频
 
 ## 办公与 PPT
 
